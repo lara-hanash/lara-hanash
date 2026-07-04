@@ -12,7 +12,6 @@ What makes me different: I bridge technology and business logic. I don't just wr
 - 🏋️ Recently shipped **Build4All Gym**, a multi-tenant gym-management platform, as a Software Engineering Intern at Build4All — now live in production
 - 🔧 Worked the full stack on that product: Spring Boot/Java backend modules **and** Flutter screens, in the same codebase
 - 🧪 Own real QA experience: tested authentication, multi-tenant isolation, and payment gateways (Stripe, PayPal, MPGS, bank transfer) in Postman
-- 🌱 Currently sharpening full-stack web skills (HTML, CSS, JavaScript, Node.js, React, PostgreSQL) and cloud fundamentals
 - 🎯 Open to Junior Full-Stack, Backend, or Flutter Developer roles
 
 <br>
